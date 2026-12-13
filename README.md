@@ -16,12 +16,12 @@ A simple two-player Tic-Tac-Toe game built with Python.
 
 ## How to Run
 
-1.  Save the Python code in a file named `main.py`.
+1.  Save the Python code in a file named `python XO_Project.py`.
 2.  Open a terminal in the same folder.
 3.  Run:
 
 ``` bash
-python main.py
+python XO_Project.py
 ```
 
 ## How to Play
